@@ -95,6 +95,10 @@ I am happy to accept invitations for talks, subject to time, budget, and family 
   <summary>📅 My Schedule (2026)</summary>
     <ol>
 
+     <li><b>BRIN Physics Seminar</b><br> 
+      <button class="btn--article-black">Seminar</button>&nbsp; <span style="color:#900C3F">Speaker</span>, 
+      BRIN, Indonesia. (Dec 16, 2026) <br> </li> 
+      
       <li><b>2nd Southeast Asian Workshop on Nuclear and Hadron Physics</b><br> 
       <button class="btn--article-blue">Workshop</button> <span style="color:#900C3F">Organizer</span>, 
       <a href="https://indico.global/event/13949/">Khon Kaen University, Thailand</a> (Dec 1–5, 2026)</li>
